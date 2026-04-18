@@ -1,0 +1,22 @@
+{
+  "model_type": "classification",
+  "input_schema": {
+    "shape": [null, 8],
+    "dtype": "float64",
+    "feature_names": [
+      "bridge_amount_usd",
+      "tx_count_1h",
+      "time_of_day",
+      "gas_price_multiplier",
+      "destination_chain_delay",
+      "wallet_age_days",
+      "repeat_bridge_count",
+      "cross_chain_pattern_score"
+    ]
+  },
+  "output_schema": {
+    "anomaly_detected": "int64"
+  },
+  "description": "Detects anomalous bridge transactions that may indicate exploits or unusual fund flows. Useful for bridge monitoring and security tools.",
+  "tags": ["web3", "bridge", "security", "anomaly", "cross-chain"]
+}
